@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="cs" data-mode="drone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geodrona – dronová geodézie a fotogrammetrie | Ing. Ondřej Nový</title>
+<meta name="description" content="Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto a 3D modely terénu. Projekt se připravuje, přesměrováváme na portfolio Ing. Ondřeje Nového.">
+<meta name="keywords" content="geodrona, dron, dronová geodézie, fotogrammetrie, ortofoto, LiDAR, 3D model terénu, letecké mapování, geodet, Ondřej Nový, Bolatice">
+<meta name="author" content="Ing. Ondřej Nový">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a1114">
+<meta name="geo.region" content="CZ-80">
+<meta name="geo.placename" content="Bolatice">
+<meta name="geo.position" content="49.8869;18.0836">
+<meta name="ICBM" content="49.8869, 18.0836">
+<link rel="canonical" href="https://geodrona.cz/">
+<link rel="alternate" hreflang="cs" href="https://geodrona.cz/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Geodrona">
+<meta property="og:title" content="Geodrona – dronová geodézie a fotogrammetrie | Ing. Ondřej Nový">
+<meta property="og:description" content="Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto a 3D modely terénu. Projekt se připravuje, přesměrováváme na portfolio Ing. Ondřeje Nového.">
+<meta property="og:url" content="https://geodrona.cz/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Geodrona – dronová geodézie a fotogrammetrie | Ing. Ondřej Nový">
+<meta name="twitter:description" content="Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto a 3D modely terénu. Projekt se připravuje, přesměrováváme na portfolio Ing. Ondřeje Nového.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="prefetch" href="https://novyo.geodetak.cz/">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Geodrona", "url": "https://geodrona.cz/", "inLanguage": "cs-CZ", "description": "Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto a 3D modely terénu. Projekt se připravuje, přesměrováváme na portfolio Ing. Ondřeje Nového."}, {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Geodrona", "url": "https://geodrona.cz/", "description": "Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto a 3D modely terénu. Projekt se připravuje, přesměrováváme na portfolio Ing. Ondřeje Nového.", "areaServed": "CZ", "address": {"@type": "PostalAddress", "addressLocality": "Bolatice", "addressCountry": "CZ"}, "geo": {"@type": "GeoCoordinates", "latitude": 49.8869, "longitude": 18.0836}, "founder": {"@type": "Person", "name": "Ing. Ondřej Nový", "jobTitle": "Geodet a kartograf", "url": "https://novyo.geodetak.cz/", "sameAs": ["https://novyo.geodetak.cz/"]}, "knowsAbout": ["Ortofoto", "Fotogrammetrie", "Mračna bodů", "3D modely"]}]</script>
+<noscript><meta http-equiv="refresh" content="10; url=https://novyo.geodetak.cz/"></noscript>
+</head>
+<body>
+<canvas id="terrain" aria-hidden="true"></canvas>
+<div class="grid" aria-hidden="true"></div>
+<div class="reticle" id="reticle" aria-hidden="true"><span></span></div>
+
+<header class="hud-top">
+  <div class="brand"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 6v14M32 44v14M6 32h14M44 32h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>geodrona.cz</span></div>
+  <div class="status"><i class="dot"></i><span id="status">GNSS · RTK FIX</span></div>
+</header>
+
+<main class="panel">
+  <p class="eyebrow">Letecká geodézie · Fotogrammetrie · LiDAR</p>
+  <h1>Projekt <em>Geodrona</em><br>se připravuje k letu.</h1>
+  <p class="lead">Web <strong>geodrona.cz</strong> zatím není spuštěn. Mezitím vás přesměrovávám na portfolio geodeta a kartografa <strong>Ing. Ondřeje Nového</strong>.</p>
+  <ul class="services" aria-label="Zaměření projektu"><li>Ortofoto</li><li>Fotogrammetrie</li><li>Mračna bodů</li><li>3D modely</li></ul>
+
+  <div class="redirect">
+    <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="prog" id="prog"/></svg>
+    <div class="count"><b id="sec">10</b><small>s</small></div>
+    <div class="actions">
+      <p id="msg" aria-live="polite">Přesměrovávám na portfolio…</p>
+      <div class="btns">
+        <a class="btn primary" id="go" href="https://novyo.geodetak.cz/" rel="author">Přejít na portfolio Ing. Ondřeje Nového →</a>
+        <button class="btn ghost" id="pause" type="button">Zastavit</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<aside class="hud-side" aria-hidden="true">
+  <div><label>LAT</label><span id="lat">49.88690</span></div>
+  <div><label>LON</label><span id="lon">18.08360</span></div>
+  <div><label id="l3">ALT</label><span id="alt">120.0 m</span></div>
+  <div><label>SAT</label><span id="sat">24</span></div>
+  <div><label>HDOP</label><span id="hdop">0.6</span></div>
+  <div><label>S-JTSK</label><span id="jtsk">EPSG:5514</span></div>
+</aside>
+
+<footer class="hud-bottom">
+  <span>© <span id="yr">2026</span> Geodrona · Ing. Ondřej Nový · Bolatice, CZ</span>
+  <a href="https://novyo.geodetak.cz/">novyo.geodetak.cz</a>
+</footer>
+<script>window.REDIRECT_URL="https://novyo.geodetak.cz/";</script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
