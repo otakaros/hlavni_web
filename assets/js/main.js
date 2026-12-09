@@ -9,6 +9,7 @@ let left=TOTAL,paused=false;const C=326.7,prog=$("prog");
 const tick=()=>{if(paused)return;left--;$("sec").textContent=Math.max(left,0);prog.style.strokeDashoffset=C*(1-left/TOTAL);
  if(left<=0){$("msg").textContent="Přesměrovávám…";clearInterval(t);location.replace(URL_);}};
 const t=setInterval(tick,1000);
+addEventListener("ad:engage",()=>{if(paused)return;paused=true;$("pause").textContent="Pokračovat";$("msg").textContent="Přesměrování pozastaveno.";});
 $("pause").addEventListener("click",e=>{paused=!paused;e.target.textContent=paused?"Pokračovat":"Zastavit";
  $("msg").textContent=paused?"Přesměrování pozastaveno.":"Přesměrovávám na portfolio…";});
 // reticle + coordinates

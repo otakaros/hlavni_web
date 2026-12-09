@@ -1,1 +1,29 @@
-{"name": "Geodrona", "short_name": "Geodrona", "lang": "cs", "start_url": "/", "display": "standalone", "background_color": "#0a1114", "theme_color": "#0a1114", "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{
+ "name": "Geodrona – Ing. Ondřej Nový",
+ "short_name": "Geodrona",
+ "description": "Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto, LiDAR a 3D modely terénu. Ing. Ondřej Nový, Bolatice u Opavy.",
+ "lang": "cs",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0a1114",
+ "theme_color": "#0a1114",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  },
+  {
+   "src": "/android-chrome-192x192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/android-chrome-512x512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

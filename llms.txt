@@ -1,0 +1,21 @@
+# Geodrona
+
+> Geodrona.cz – letecké mapování drony, fotogrammetrie, ortofoto, LiDAR a 3D modely terénu. Ing. Ondřej Nový, Bolatice u Opavy.
+
+Geodrona (geodrona.cz) je projekt Ing. Ondřeje Nového, geodeta a kartografa z Bolatic (Moravskoslezský kraj, CZ). Web je ve přípravě a přesměrovává na portfolio.
+
+## Služby
+- Dronová geodézie
+- Fotogrammetrie
+- Ortofoto
+- LiDAR
+- 3D model terénu
+- Výpočet kubatur
+
+## Odkazy
+- [Portfolio Ing. Ondřeje Nového](https://novyo.geodetak.cz/)
+- [Geodetak – geodézie a GIS](https://geodetak.cz/)
+- [Geodrona – dronová geodézie](https://geodrona.cz/)
+
+## Partneři
+- [Weblevne – moderní weby levně](https://weblevne.geodrona.cz/)
